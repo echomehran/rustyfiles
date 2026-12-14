@@ -425,7 +425,6 @@ impl FolderView {
         let prefs = cx.global::<crate::settings::Settings>();
         let (mp, show_flatten, explorer_theme) = (prefs.menu.clone(), prefs.show_flatten, prefs.windows_file_explorer_theme);
         let mut v: Vec<Item> = Vec::new();
-        let _keyed: std::collections::HashMap<&'static str, Item> = std::collections::HashMap::new();
 
         let open_icon = if explorer_theme {
             items
